@@ -1,0 +1,932 @@
+    /* Reset + Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman ';
+}
+
+body {
+  color: #222;
+  background: #fff;
+}
+
+/* Navigation */
+.navbar {
+position: fixed;
+width: 100%;
+top: 0;
+left: 0;
+z-index: 10;
+padding: 20px 40px;
+background-color: white;
+color:black;
+font:14px "Times New Roman"
+}
+.logo img{
+  height: 45px;
+}
+nav{
+  display: flex;
+  align-items:center;
+  gap: 20px;
+}
+nav a{
+  color: black;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* DEFAULT MENU */
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .nav-container {
+    justify-content: space-between;
+  }
+
+  .menu {
+    gap: 15px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .menu a {
+    padding: 12px 0;
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+}
+.hero{
+position: relative;
+height: 90vh;
+overflow: hidden;
+}
+.hero::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0,);
+  z-index: 2;
+}
+.hero-content{
+  position: relative;
+  z-index: 3;
+  color: white;
+  text-align: center;
+  top:50%;
+  transform: translateY(-50%);
+}
+.hero-content h1{
+  font-size: 3rem;
+}
+.hero-video{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 1;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items:center;
+  max-width: 1200px;
+  margin:left;
+}
+
+nav a {
+  color: black;
+  font-family: 'Times New Roman';
+  font-size: larger;
+}
+.stone-banner{
+  width:100%;
+  overflow: hidden;
+  margin-top: -5px;
+}
+.stone-banner img{
+  width: 100%;
+  display: block;
+}
+.rhythm-banner{
+  width: 100%;
+  overflow: hidden;
+  margin-top: -5px;
+}
+.rhythm-banner img{
+  width:100%;
+  display: block;
+}
+.energy-hub {
+  width:100%;
+  overflow: hidden;
+  margin-top:-5px;
+}
+.energy-hub  img{
+  width:100%;
+  display: block;
+}
+/*nav a:hover {
+  color: #f60;
+}*/
+
+/* Hero */
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Sections */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 25px;
+  color: #111;
+}
+
+/* Category & Product Grids */
+
+.category{
+  text-align: center;
+  cursor: pointer;
+  background: white;
+}
+.categories-section{
+  padding:60px 40px;
+  background: white;
+}
+.categories-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.categories-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.category img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  transition: transform 0.6s ease-out, box-shadow 0.3s ease;
+  display: block;
+  border: 1px solid lightgray;
+  border-radius: 14px;
+}
+.category img:hover{
+  transform: none;
+  box-shadow: 0 0 20px rgba(0,0,0,0.25);
+}
+ 
+.category-label{
+  background: #D1001F;
+  color: white;
+  font-size: 16spx;
+  padding: 10px 0;
+  margin-top: 8px;
+  border-radius: 14px;
+  letter-spacing: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.product{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.product-section{
+  padding:60px 40px;
+  background: white;
+}
+.product-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.product-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.product img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  transition: transform 0.4s ease; 
+  display: block;
+  border-radius: 14px;
+}
+.product img:hover {
+  transform: translateY(10px);
+}
+.product-label{
+  background: #D1001F;
+  color: white;
+  font-size: 16spx;
+  padding: 10px 0;
+  margin-top: 8px;
+  border-radius: 14px;
+  letter-spacing: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition:none;
+}
+/* NEW INFO LINE */
+.product-label .name {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 0;
+  background: #D1001F;
+  border-radius: 14px;
+  text-align: center;
+  color: white;
+}
+.product-label .info {
+  display: block;           
+  background:white;
+  color:black ;     
+  font-size: 13px;
+  font-weight: 400;
+  margin-top: 8px;          
+  padding:6px 0;             
+  border-radius:6px;         
+  text-align: center;
+  line-height: 1.4;
+}
+
+/*CHARGERS*/
+.charger{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.charger-section{
+  padding:60px 40px;
+  background: white;
+}
+.charger-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.charger-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.charger img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*CABLES SECTION*/
+.cable{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.cable-section{
+  padding:60px 40px;
+  background: white;
+}
+.cable-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.cable-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.cable img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*POWERBANK SECTION*/
+
+.powerbank{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.powerbank-section{
+  padding:60px 40px;
+  background: white;
+}
+.powerbank-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.powerbank-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.powerbank img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*NECKBAND SECTION*/
+
+.neckband{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.neckband-section{
+  padding:60px 40px;
+  background: white;
+}
+.neckband-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.neckband-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.neckband img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*TWS SECTION*/
+
+.tws{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.tws-section{
+  padding:60px 40px;
+  background: white;
+}
+.tws-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.tws-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.tws img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*WIREDEARPHONE SECTION*/
+
+.wiredearphone{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.wiredearphone-section{
+  padding:60px 40px;
+  background: white;
+}
+.wiredearphone-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.wiredearphone-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.wiredearphone img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/*USERMANUAL SECTION*/
+
+.usermanual{
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  background: white;
+}
+
+.usermanual-section{
+  padding:60px 40px;
+  background: white;
+}
+.usermanual-title{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+  
+}
+.usermanual-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  
+}
+.usermanual img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+}
+
+
+/* FIX CARD LAYOUT */
+.product,
+.charger,
+.cable,
+.powerbank,
+.neckband,
+.tws,
+.wiredearphone,
+.usermanual{
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+}
+
+/* IMAGE SHOULD NOT CUT SPACE */
+.product img,
+.charger img,
+.cable img,
+.powerbank img,
+.neckband img,
+.tws img,
+.wiredearphone img,
+.usermanual img{
+  width:100%;
+  height:auto;
+  object-fit:cover;
+}
+
+/* LABEL CONTAINER */
+.product-label,
+.charger-label,
+.cable-label,
+.powerbank-label,
+.neckband-label,
+.tws-label,
+.wiredearphone-label,
+.usermanual-label{
+  background:transparent;
+  margin-top:10px;
+  padding:0 6px;   /* prevents edge cutting */
+}
+
+/* PRODUCT NAME */
+.product-label .name,
+.charger-label .name,
+.cable-label .name,
+.powerbank-label .name,
+.neckband-label .name,
+.tws-label .name,
+.wiredearphone-label .name,
+.usermanual-label .name{
+  display:block;
+  background:#D1001F;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  padding:10px;
+  border-radius:12px;
+}
+
+/* DESCRIPTION */
+.product-label .info,
+.charger-label .info,
+.cable-label .info,
+.powerbank-label .info,
+.neckband-label .info,
+.tws-label .info,
+.wiredearphone-label .info,
+.usermanual-label .info{
+  display:block;
+  background:white;
+  color:black;
+  font-size:13px;
+  margin-top:6px;
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid #eee;
+  line-height:1.4;
+}
+
+/* Subscribe */
+/* GOAT Digital style subscribe */
+.subscribe-section-goat {
+  background: linear-gradient(to bottom, rgba(255, 254, 254, 1) 36%, rgba(250, 211, 211, 1) 100%);
+  padding: 40px 20px;
+}
+
+.subscribe-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.subscribe-text-goat h3 {
+  font-size: 29.6744px;
+  /*font-weight: bold;*/
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.subscribe-text-goat p {
+  font-size: 15px;
+  color: #555;
+}
+
+.subscribe-form-goat form {
+  display: flex;
+  flex-direction: row;
+  /*gap: 10px;*/
+  width: 100%;
+  max-width: 420px;
+}
+
+.subscribe-form-goat input {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+  flex:1;
+  /*width: 100%;*/
+}
+
+.subscribe-form-goat button {
+  padding: 12px 22px;
+  background: #72AEC8;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius:0 4px 4px 0;
+  transition: background 0.3s ease;
+}
+
+.subscribe-form-goat button:hover {
+  background: #020709;
+}
+
+/* Footer */
+/* Footer Layout */
+
+.footer {
+  background: white;
+  color: #808080;
+  padding: 60px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 40px;
+}
+
+.footer-col h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  color: #bbb;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Logo */
+.footer-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #bbb;
+  font-size: 16px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/* Social */
+.footer-social a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #bbb;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-social a:hover {
+  color: white;
+}
+
+/* Bottom */
+
+.footer-bottom {
+  text-align: left;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding-top: 15px;
+  font-size: 16px;
+  color: #888;
+}
+
+
+/* LAPTOP / LARGE SCREENS */
+@media (max-width: 1200px) {
+  .categories-container,
+  .product-container,
+  .charger-container,
+  .cable-container,
+  .powerbank-container,
+  .neckband-container,
+  .tws-container,
+  .wiredearphone-container,
+  .usermanual-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+}
+
+/* TABLET SCREENS */
+@media (max-width: 992px) {
+  .categories-container,
+  .product-container,
+  .charger-container,
+  .cable-container,
+  .powerbank-container,
+  .neckband-container,
+  .tws-container,
+  .wiredearphone-container,
+  .usermanual-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  .subscribe-inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .subscribe-form-goat {
+    flex-direction: column;
+  }
+
+  .subscribe-form-goat input,
+  .subscribe-form-goat button {
+    width: 100%;
+    border-radius: 4px;
+    margin: 5px 0 0 0;
+  }
+}
+
+/* MOBILE SCREENS */
+@media (max-width: 768px) {
+  .categories-container,
+  .product-container,
+  .charger-container,
+  .cable-container,
+  .powerbank-container,
+  .neckband-container,
+  .tws-container,
+  .wiredearphone-container,
+  .usermanual-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.5rem;
+    padding: 0 10px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hero {
+    height: 60vh;
+  }
+
+  .subscribe-inner {
+    gap: 15px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* NAVBAR MOBILE TOGGLE */
+@media (max-width: 480px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    z-index: 99;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .menu a {
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+  }
+}
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
